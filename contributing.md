@@ -149,7 +149,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Call of Duty Warzone · Updated 2026-12-22 · Shared under the MIT License*
+*Call of Duty Warzone · Updated 2026-12-23 · Shared under the MIT License*
 
 
-*Last updated: 2026-12-22*
+*Last updated: 2026-12-23*
